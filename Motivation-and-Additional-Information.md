@@ -2,12 +2,12 @@ In general, hazards to crops have a big impact on nutrient absorption, photosynt
 
 A better approach to agriculture, one that focuses more on the plants themselves, is required. The vast domain of precision agriculture has been receiving increasing interest in recent years for its capability to monitor and quantify a plant’s response to a stress factor and to distinguish between crop species. Ranging from early crop disease detection to crop management, the full extent of its applicability is much more so needed now, given the aforementioned issues.
 
-Spectral Imaging for Precision Agriculture
+### Spectral Imaging for Precision Agriculture
  
 <img width="478" height="276" alt="image" src="https://github.com/user-attachments/assets/8fd3f584-81ee-48f3-9c96-969c98355691" />
 
 “Leaf - incoming radiance” interaction can be split into three categories: reflectance, absorption and transmittance. When a plant is exposed to stress, the changes in pigments and resource allocation cause in turn changes in reflectance. This phenomenon calls for multivariate image analysis, a promising technique for plant phenotyping. Multispectral (MS) and Hyperspectral (HS) imaging are types of spectral imaging, providing spectral and spatial information. In agriculture spectral sensors are widely used for monitoring a plant’s physiology and biochemistry with a spectral resolution which extends beyond the visible spectrum (such applications include retrieval of various crop and soil attributes, like crop chlorophyll content, biomass, yield, and soil degradation). This novel technology gives farmers the capability properly map their fields and have a real way to measure which areas are underperforming and need to be addressed. 
 
-Machine Learning
+### Machine Learning
 
 Machine Learning (ML) started from the simple premise that computers would be able to learn to distinguish patterns and use them to solve tasks they were not initially programmed for. Given the state of the art computing technologies, ML can not only do that, but analyse very complex data sets and produce accurate responses. In an industry where reducing waste, enhancing effectiveness and lowering production costs are imperative (such is the case for the agricultural segment) it is only natural to search for faster and more reliable solutions. Computer vision enhanced ML applications have automated the process of plant recognition or stress recognition based on visual cues, but combining ML with spectral imaging can provide new information derived from spectral features.
